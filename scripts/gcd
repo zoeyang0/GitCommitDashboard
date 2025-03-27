@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+# simple wrapper to call gcd
+python3 src/gcd.py "$@"
