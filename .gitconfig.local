@@ -1,0 +1,2 @@
+[alias]
+  gcd = !python3 src/gcd.py
