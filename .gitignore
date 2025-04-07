@@ -1,3 +1,4 @@
+# macOS and Python bits
 node_modules/
 .DS_Store
 .idea/
@@ -8,3 +9,7 @@ coverage/
 AGENTS.md
 .claude
 CLAUDE.md
+
+# local venv
+.venv/
+__pycache__/
