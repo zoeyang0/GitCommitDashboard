@@ -1,3 +1,4 @@
+# misc
 # macOS and Python bits
 node_modules/
 .DS_Store
@@ -13,3 +14,7 @@ CLAUDE.md
 # local venv
 .venv/
 __pycache__/
+
+# editor swap files
+*~
+*.swp
